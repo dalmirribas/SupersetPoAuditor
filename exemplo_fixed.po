@@ -1,0 +1,200 @@
+﻿msgid ""
+msgstr ""
+"Project-Id-Version: Superset 3.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-15 00:00+0000\n"
+"PO-Revision-Date: 2024-01-15 00:00+0000\n"
+"Last-Translator: Example <example@example.com>\n"
+"Language-Team: Portuguese (Brazil)\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#  ========== TRADUÇÕES INCORRETAS (devem ser corrigidas) ==========
+msgid "Current year"
+msgstr "Executar consulta"
+
+msgid "Save changes"
+msgstr "Salvar consultas"
+
+msgid "Enable notifications"
+msgstr "Desabilitar notificações"
+
+#  Exemplo 4: Literal demais
+msgid "Dashboard"
+msgstr "Painel de bordo"
+
+#  Exemplo 5: Tradução genérica errada
+msgid "Filter results"
+msgstr "Filtrar dados"
+
+#  Exemplo 6: Contexto errado
+msgid "Run query"
+msgstr "Correr consulta"
+
+#  Exemplo 7: Inglês no lugar de português
+msgid "Delete database"
+msgstr "Delete database"
+
+#  Exemplo 8: Mistura de idiomas
+msgid "Export data"
+msgstr "Exportar data"
+
+#  Exemplo 9: Tradução literal sem sentido
+msgid "Time grain"
+msgstr "Grão de tempo"
+
+#  Exemplo 10: Placeholder faltando
+msgid "Query %(id)s failed"
+msgstr "Consulta falhou"
+
+#  Exemplo 11: Placeholder extra/errado
+msgid "Database connection"
+msgstr "Conexão %(db)s ao banco"
+
+#  Exemplo 12: msgstr vazio
+msgid "Chart properties"
+msgstr ""
+
+#  Exemplo 13: Tradução técnica errada
+msgid "Apply filter"
+msgstr "Aplicar filtração"
+
+#  Exemplo 14: Tempo verbal errado
+msgid "Loading data"
+msgstr "Carregado dados"
+
+#  Exemplo 15: Número/plural errado
+msgid "1 row selected"
+msgstr "1 linhas selecionada"
+
+#  ========== TRADUÇÕES CORRETAS (não devem ser alteradas) ==========
+#  Exemplo 16: Correta com placeholders
+msgid "Running statement %(statement_num)s out of %(statement_count)s"
+msgstr "Executando instrução %(statement_num)s de %(statement_count)s"
+
+#  Exemplo 17: Correta simples
+msgid "Cancel"
+msgstr "Cancelar"
+
+#  Exemplo 18: Correta técnica
+msgid "SQL Editor"
+msgstr "Editor SQL"
+
+#  Exemplo 19: Correta com contexto
+msgid "Last modified"
+msgstr "Última modificação"
+
+#  Exemplo 20: Correta longa
+msgid ""
+"This query took %(duration)s seconds to run. The result contains %(rows)s "
+"rows."
+msgstr ""
+"Esta consulta levou %(duration)s segundos para executar. O resultado contém "
+"%(rows)s linhas."
+
+#  ========== CASOS ESPECIAIS ==========
+#  Exemplo 21: Tradução questionável mas aceitável
+msgid "Refresh dashboard"
+msgstr "Atualizar painel"
+
+#  Exemplo 22: Multi-linha correto
+msgid ""
+"Click here to explore your data.\n"
+"You can create charts and dashboards."
+msgstr ""
+"Clique aqui para explorar seus dados.\n"
+"Você pode criar gráficos e painéis."
+
+#  Exemplo 23: Multi-linha COM ERRO (tradução errada)
+msgid ""
+"Select a database connection.\n"
+"Enter your SQL query below."
+msgstr ""
+"Selecionar uma consulta de banco.\n"
+"Digite sua conexão SQL abaixo."
+
+#  Exemplo 24: Repetição suspeita (mesmo msgstr para vários msgid diferentes)
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Modify"
+msgstr "Editar"
+
+msgid "Change"
+msgstr "Editar"
+
+msgid "Update"
+msgstr "Editar"
+
+msgid "Alter"
+msgstr "Editar"
+
+msgid "Revise"
+msgstr "Editar"
+
+#  ========== IGNORADOS (msgid curto <=3) ==========
+msgid "Ok"
+msgstr "OK"
+
+msgid "Go"
+msgstr "Ir"
+
+msgid "New"
+msgstr "Novo"
+
+#  ========== CASOS ESPECIAIS: HTML E FORMATAÇÃO ==========
+#  Exemplo 24: HTML com indentação (CORRETO)
+msgid ""
+"            <p>Your report was generated successfully.</p>\n"
+"            <p>Check your email.</p>"
+msgstr ""
+"            <p>Seu relatório foi gerado com sucesso.</p>\n"
+"            <p>Verifique seu e-mail.</p>"
+
+#  Exemplo 25: HTML com indentação (INCORRETO - perdeu indentação)
+msgid ""
+"            <p>Your alert was triggered.</p>\n"
+"            <p>Please review the data.</p>"
+msgstr ""
+"<p>Seu alerta foi acionado.</p>\n"
+"<p>Por favor revise os dados.</p>"
+
+#  Exemplo 26: HTML com placeholder e indentação (INCORRETO)
+msgid ""
+"            <p>Your report/alert was unable to be generated because of the "
+"following error: %(text)s</p>\n"
+"            <p>Please check your dashboard/chart for errors.</p>\n"
+"            <p><b><a href=\"%(url)s\">%(call_to_action)s</a></b></p>"
+msgstr ""
+"Seu relatório/alerta não pôde ser gerado devido ao seguinte erro: "
+"%(text)s\n"
+"Verifique seu painel/gráfico para erros.\n"
+"%(call_to_action)s"
+
+#  ========== CASOS ESPECIAIS: ENTRADAS PLURAIS ==========
+#  Exemplo 27: Plural CORRETO
+#, fuzzy, python-format
+msgid "%(count)s item selected"
+msgid_plural "%(count)s items selected"
+msgstr[0] "%(count)s item selecionado"
+msgstr[1] "%(count)s itens selecionados"
+
+#  Exemplo 28: Plural INCORRETO (tradução errada)
+#, fuzzy, python-format
+msgid "%(suggestion)s instead of \"%(undefinedParameter)s?\""
+msgid_plural ""
+"%(firstSuggestions)s or %(lastSuggestion)s instead of "
+"\"%(undefinedParameter)s\"?"
+msgstr[0] "%(suggestion)s em vez de \"%(undefinedParameter)s?\""
+msgstr[1] ""
+"%(firstSuggestions)s ou %(lastSuggestion)s em vez de "
+"\"%(undefinedParameter)s\"?"
+
+#  Exemplo 29: Plural INCORRETO (não traduzido)
+#, python-format
+msgid "Delete %(count)s database"
+msgid_plural "Delete %(count)s databases"
+msgstr[0] "Excluir %(count)s banco de dados"
+msgstr[1] "Excluir %(count)s bancos de dados"
